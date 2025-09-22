@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <i class="fa-solid fa-shield-halved"></i>
+
+    <!-- Hamburger button -->
+    <div class="hamburger" id="hamburger">
+      ☰
+    </div>
+
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li>
+          <a href="#">Features ▾</a>
+          <ul>
+            <li><a href="#features">Feature 1</a></li>
+            <li><a href="#features">Feature 2</a></li>
+            <li><a href="#features">Feature 3</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#">Services ▾</a>
+          <ul>
+            <li><a href="#features">Service 1</a></li>
+            <li><a href="#features">Service 2</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Our Website</h1>
+    <p>Your success starts here. Join us today!</p>
+    <a href="#contact"><button class="btn">Get Started</button></a>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="feature">
+      <h2>🚀 Fast</h2>
+      <p>Our services are optimized for speed and performance.</p>
+    </div>
+    <div class="feature">
+      <h2>🔒 Secure</h2>
+      <p>We ensure top-notch security for all your data.</p>
+    </div>
+    <div class="feature">
+      <h2>💡 Innovative</h2>
+      <p>Always bringing you the latest and most creative solutions.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MyWebsite. All rights reserved.</p>
+    <p>
+      <a href="#">Privacy Policy</a> | 
+      <a href="#">Terms of Service</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
